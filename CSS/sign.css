@@ -1,0 +1,144 @@
+body {
+    background-color: #f5f5f5; /* Light gray background */
+    font-family: 'Arial', sans-serif; /* Clean font style */
+    margin: 0;
+    padding: 0;
+}
+
+/* Container styles */
+.container {
+    max-width: 800px; /* Limit container width */
+    margin: 50px auto; /* Center the container */
+    padding: 20px; /* Padding inside the container */
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+    background-color: #ffffff; /* White background for the form */
+}
+
+/* Header styles */
+h1 {
+    text-align: center; /* Center align text */
+    color: #070a07; /* Green color for header */
+    /* Larger font size for header */
+}
+
+/* Fieldset styles */
+fieldset {
+    border: 2px solid #ffffff; /* Green border for fieldset */
+    border-radius: 8px; /* Rounded corners for fieldset */
+    padding: 20px;
+}
+
+/* Legend styles */
+legend {
+    font-weight: bold;
+    color: #4caf50;
+}
+
+/* Label styles */
+label {
+    font-weight: bold;
+    color: #333333; /* Dark gray text color for labels */
+}
+
+/* Input and textarea styles */
+input.form-control,
+textarea,
+select {
+    width: 100%; /* Full width inputs */
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #cccccc; /* Light gray border */
+}
+
+input.form-control:hover,
+textarea:hover,
+select:hover {
+    border-color: #4caf50; /* Green border on hover */
+}
+
+textarea {
+    resize: none; /* Disable resizing of textarea */
+}
+
+/* Button styles */
+button,
+input[type="submit"],
+input[type="reset"] {
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: #4caf50; /* Green button color */
+    color: white;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #388e3c; /* Darker green on hover */
+}
+
+.btn-secondary {
+    background-color: #a5d6a7; /* Light green button color for reset button */
+    color: white;
+    border: none;
+}
+
+.btn-secondary:hover {
+    background-color: #81c784; /* Darker light green on hover */
+}
+
+#Back {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 10px 2px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 10px 2px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+/* Table styles (for form layout) */
+table {
+    width: 100%;
+}
+
+td {
+    padding-bottom: 15px;
+}
+
+/* Footer styles */
+footer {
+    text-align: center;
+    margin-top: 20px;
+}
+
+footer p {
+    font-size: 14px;
+}

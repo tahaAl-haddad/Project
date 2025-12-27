@@ -1,0 +1,106 @@
+@font-face {
+	font-family: "althawra-fikra";
+	src: url("../fonts/althawra-fikra.ttf");
+}
+
+body {
+	direction: ltr;
+	font-family: "althawra-fikra";
+	width: 90%;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+#header {
+	background-color: #4be911;
+	color: #fff;
+	padding: 10px;
+}
+
+nav {
+	padding: 10px;
+	text-align: center;
+	font-size: 18px;
+	background-color: #4be911;
+}
+
+nav a {
+	text-decoration: none;
+	margin-left: 10px;
+	padding: 10px;
+	color: #fff;
+}
+
+nav a:hover {
+	color: #000;
+}
+
+ul.list-group li.list-group-item {
+	cursor: pointer;
+}
+
+input[type="number"],
+input[type="datetime-local"],
+input[type="date"],
+select {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0 20px;
+    display: inline-block;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+input:hover,
+select:hover {
+	background-color: #BDC3C7;
+	border: 1px #5af238 dotted;
+}
+
+pre {
+	color: #dc3545;
+}
+
+#format {
+	color: #dc3545;
+}
+
+#footer {
+	background-color: #0057a0;
+	padding: 10px;
+}
+.profile-image {
+	width: 150px;
+	height: 150px;
+	border-radius: 50%;
+	object-fit: cover;
+	border: 4px solid #25D366;
+}
+.profile-header {
+	background-color: #fff;
+	border-radius: 10px;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+	padding: 20px;
+	text-align: center;
+	margin-top: 20px;
+}
+.profile {
+    width: 150px; /* Set the desired width of the profile container */
+    height: 150px; /* Set the desired height of the profile container */
+    border-radius: 50%; /* Makes the container circular */
+    overflow: hidden; /* Ensures the image stays within the circular bounds */
+    border: 2px solid #ccc; /* Optional: Adds a border around the profile */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f0f0f0; /* Optional: Background color for the profile */
+}
+
+/* Image inside the profile container */
+.profile-image {
+    width: 100%; /* Makes the image fill the container */
+    height: 100%; /* Makes the image fill the container */
+    object-fit: cover; /* Ensures the image covers the area without distortion */
+    border-radius: 50%; /* Optional: Makes the image circular */
+}
